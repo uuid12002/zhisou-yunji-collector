@@ -1,0 +1,8 @@
+{
+  "question": "如何查看一条结果的正文与引用？",
+  "answer": "此条记录为演示数据。页面分别呈现问题、正文、引用条目和 JSON。字段内容来自本地文件。",
+  "sources": [
+    {"title": "示例引用地址", "url": "https://example.com/reference"},
+    {"title": "未提供地址的条目", "url": ""}
+  ]
+}
